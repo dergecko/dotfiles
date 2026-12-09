@@ -1,0 +1,33 @@
+# wiremix: PipeWire mixer, opened by right-clicking the waybar volume module.
+# Gruvbox colors, matching alacritty and waybar.
+
+theme = "gruvbox"
+
+[themes.gruvbox]
+default_device = { fg = "#fabd2f" }
+default_stream = { fg = "#fabd2f" }
+selector = { fg = "#8ec07c", add_modifier = "BOLD" }
+tab = { fg = "#a89984" }
+tab_selected = { fg = "#8ec07c", add_modifier = "BOLD" }
+tab_marker = { fg = "#8ec07c" }
+list_more = { fg = "#928374" }
+node_title = { fg = "#ebdbb2" }
+node_target = { fg = "#83a598" }
+volume = { fg = "#ebdbb2" }
+volume_empty = { fg = "#504945" }
+volume_filled = { fg = "#d3869b" }
+meter_inactive = { fg = "#504945" }
+meter_active = { fg = "#b8bb26" }
+meter_overload = { fg = "#fb4934" }
+meter_center_inactive = { fg = "#504945" }
+meter_center_active = { fg = "#b8bb26" }
+config_device = { fg = "#ebdbb2" }
+config_profile = { fg = "#83a598" }
+dropdown_icon = { fg = "#a89984" }
+dropdown_border = { fg = "#928374" }
+dropdown_item = { fg = "#ebdbb2" }
+dropdown_selected = { fg = "#282828", bg = "#8ec07c" }
+dropdown_more = { fg = "#928374" }
+help_border = { fg = "#928374" }
+help_item = { fg = "#ebdbb2" }
+help_more = { fg = "#928374" }

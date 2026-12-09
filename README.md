@@ -18,6 +18,7 @@
 
 - NetworkManager + nm-connection-editor: wifi menu and network settings
 - bluetui: bluetooth manager, opened from waybar (not packaged in Fedora, installed via cargo)
+- wiremix: audio mixer, opened on right-click of the waybar volume module (installed via cargo, needs pipewire-devel clang-devel)
 - bluez: bluetooth on/off on right-click in waybar (`bluetoothctl`)
 - tuned-ppd: power profile switching (power-profiles-daemon API)
 - wireplumber: volume keys (`wpctl`)
@@ -38,9 +39,9 @@
 ```sh
 sudo dnf install niri waybar alacritty fish fuzzel swaybg swaylock cliphist wl-clipboard xwayland-satellite \
     NetworkManager nm-connection-editor tuned-ppd wireplumber pulseaudio-utils playerctl brightnessctl \
-    libnotify mako inotify-tools bluez dbus-devel \
+    libnotify mako inotify-tools bluez dbus-devel pipewire-devel clang-devel \
     dejavu-sans-mono-fonts powerline-fonts fontawesome-6-free-fonts
-cargo install bluetui
+cargo install bluetui wiremix
 ./install.sh
 ```
 

@@ -171,6 +171,7 @@
 		},
 		"scroll-step": 1,
 		"on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+		"on-click-right": "alacritty --class wiremix -e $HOME/.cargo/bin/wiremix",
 		"tooltip": false
 	},
 
