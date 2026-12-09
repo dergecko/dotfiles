@@ -399,6 +399,12 @@ layer-rule {
     place-within-backdrop true
 }
 
+// Hide mako notifications from screencasts (Meet, Zoom, etc.).
+layer-rule {
+    match namespace="^notifications$"
+    block-out-from "screencast"
+}
+
 // Rounded corners for all windows; the focus ring follows the radius.
 window-rule {
     geometry-corner-radius 12
