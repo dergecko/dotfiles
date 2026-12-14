@@ -445,6 +445,8 @@ binds {
     XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-"; }
     XF86AudioMute        allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
     XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+    // Toggle mute on all mics (state follows the default source), with a notification.
+    Mod+Shift+M allow-when-locked=true hotkey-overlay-title="Toggle Mute All Mics" { spawn-sh "if pactl get-source-mute @DEFAULT_SOURCE@ | grep -q yes; then m=0; else m=1; fi; for s in $(pactl list short sources | cut -f2 | grep -v monitor); do pactl set-source-mute $s $m; done; [ $m = 1 ] && notify-send -t 1500 'Mics muted' || notify-send -t 1500 'Mics live'"; }
 
     // Example media keys mapping using playerctl.
     // This will work with any MPRIS-enabled media player.
