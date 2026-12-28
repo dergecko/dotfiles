@@ -164,6 +164,15 @@
 	color: @black;
 }
 
+/* Shares the sound segment; red icon when the mic is muted */
+#pulseaudio.mic {
+	padding-left: 0;
+}
+
+#pulseaudio.mic.source-muted {
+	color: @red;
+}
+
 #network {
 	background: @network;
 	color: @white;

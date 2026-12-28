@@ -11,6 +11,7 @@
 	"modules-right": [
 		"custom/arrow9",
 		"pulseaudio",
+		"pulseaudio#mic",
 		"custom/arrow8",
 		"network",
 		"custom/arrow11",
@@ -171,7 +172,22 @@
 		},
 		"scroll-step": 1,
 		"on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
-		"on-click-right": "alacritty --class wiremix -e $HOME/.cargo/bin/wiremix",
+		"on-click-right": "alacritty --class wiremix -e wiremix",
+		"tooltip": false
+	},
+
+	// Default mic mute state; click toggles all mics, scroll changes mic volume
+	"pulseaudio#mic": {
+		"format": "{format_source}",
+		"format-muted": "{format_source}",
+		"format-bluetooth": "{format_source}",
+		"format-bluetooth-muted": "{format_source}",
+		"format-source": "\uf130",
+		"format-source-muted": "\uf131",
+		"on-click": "~/.config/waybar/scripts/mic-toggle.sh",
+		"on-click-right": "alacritty --class wiremix -e wiremix",
+		"on-scroll-up": "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SOURCE@ 1%+",
+		"on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 1%-",
 		"tooltip": false
 	},
 
